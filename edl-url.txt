@@ -189,3 +189,4 @@ jw8ndw9ev.localto.NET
 L5uGB6QxH.localto.net
 edge-consumer-static.azureedge.net
 edge-consumer-static.afd.azureedge.net
+http://manage.kmail-lists.com/subscriptions/unsubscribe?cy=TVq7Zw
