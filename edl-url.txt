@@ -190,4 +190,4 @@ L5uGB6QxH.localto.net
 edge-consumer-static.azureedge.net
 edge-consumer-static.afd.azureedge.net
 manage.kmail-lists.com
-*.softexpert.com
+
